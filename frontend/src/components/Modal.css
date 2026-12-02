@@ -1,0 +1,12 @@
+.modal {
+  width: min(92vw, 460px); padding: 0; border: 0; border-radius: 16px;
+  background: var(--ghost); color: var(--black); box-shadow: 0 16px 40px #0006;
+}
+.modal::backdrop { background: #000a; }
+.modal-body { padding: 20px 24px 24px; }
+.modal-head { flex-wrap: nowrap; margin-bottom: 8px; }
+.modal-head h2 { margin: 0; font-size: 1.35rem; }
+.modal-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (prefers-reduced-motion: no-preference) {
+  .modal[open] { animation: modal-in 0.2s ease-out; }
+}

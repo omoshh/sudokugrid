@@ -1,0 +1,16 @@
+.pad { width: 100%; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.pad button {
+  aspect-ratio: 1; min-height: 48px; border: 0; border-radius: 10px; background: var(--white); box-shadow: var(--shadow);
+  font: inherit; font-size: clamp(1.4rem, 5vw, 1.9rem); font-weight: 600; color: var(--black); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+.pad button:hover:not(:disabled) { background: var(--light-blue); }
+.pad button:active:not(:disabled) { transform: scale(0.96); }
+.pad button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* beside the board: 3x3 digits, erase as a tall key on the right */
+@media (min-width: 640px) {
+  .pad { grid-template-columns: repeat(3, 1fr) 0.8fr; grid-template-rows: repeat(3, auto); }
+  .pad button { min-height: 0; }
+  .pad button:last-child { grid-column: 4; grid-row: 1 / 4; aspect-ratio: auto; }
+}

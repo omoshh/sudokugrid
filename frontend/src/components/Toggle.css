@@ -1,0 +1,14 @@
+.toggle {
+  position: relative; width: 52px; height: 30px; padding: 0; border: 0; border-radius: 999px;
+  background: var(--light-blue); cursor: pointer; flex: none;
+}
+.toggle .knob {
+  position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--white); box-shadow: 0 1px 3px #0004;
+}
+.toggle[aria-checked='true'] { background: var(--black); }
+.toggle[aria-checked='true'] .knob { transform: translateX(22px); }
+.toggle:disabled { opacity: 0.5; cursor: not-allowed; }
+@media (prefers-reduced-motion: no-preference) {
+  .toggle, .toggle .knob { transition: background 0.18s, transform 0.18s ease; }
+}

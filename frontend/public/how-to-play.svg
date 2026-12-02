@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="One row, one column and one 3 by 3 box are highlighted; each holds the digits 1 to 9 once">
+  <rect width="300" height="300" rx="18" fill="#fff"/>
+  <rect x="0" y="133.3" width="300" height="33.3" fill="#b8dbd9"/>
+  <rect x="200" y="0" width="33.3" height="300" fill="#b8dbd9"/>
+  <rect x="0" y="0" width="100" height="100" fill="#04724d" opacity=".25"/>
+  <g stroke="#b8dbd9" stroke-width="1.5" opacity=".9">
+    <path d="M33.3 0v300M66.7 0v300M133.3 0v300M166.7 0v300M233.3 0v300M266.7 0v300M0 33.3h300M0 66.7h300M0 133.3h300M0 166.7h300M0 233.3h300M0 266.7h300"/>
+  </g>
+  <g stroke="#586f7c" stroke-width="3"><path d="M100 0v300M200 0v300M0 100h300M0 200h300"/></g>
+  <g font-family="Outfit Variable, sans-serif" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="16.7" y="150">1</text><text x="50" y="150">2</text><text x="83.3" y="150">3</text><text x="116.7" y="150">4</text><text x="150" y="150">5</text><text x="183.3" y="150">6</text><text x="216.7" y="150">7</text><text x="250" y="150">8</text><text x="283.3" y="150">9</text>
+    <text x="16.7" y="16.7">9</text><text x="50" y="16.7">4</text><text x="83.3" y="16.7">6</text>
+    <text x="16.7" y="50">5</text><text x="50" y="50">8</text><text x="83.3" y="50">7</text>
+    <text x="16.7" y="83.3">2</text><text x="50" y="83.3">3</text><text x="83.3" y="83.3">1</text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+.admin-nav { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 16px; border-radius: 999px; background: var(--white); box-shadow: var(--shadow); }
+.admin-nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; color: var(--black); text-decoration: none; font-weight: 600; }
+.admin-nav a.active { background: var(--black); color: var(--ghost); }
+.admin-head { margin-bottom: 16px; }
+.admin-head h1 { margin: 0; }
+
+/* ---------- table: rows become cards on phones ---------- */
+.data-table { width: 100%; border-collapse: separate; border-spacing: 0 10px; }
+.data-table thead { display: none; }
+.data-table tr { display: grid; gap: 6px; padding: 14px 16px; margin-bottom: 12px; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); }
+.data-table td { display: grid; grid-template-columns: 100px 1fr; align-items: center; gap: 8px; }
+.data-table td::before { content: attr(data-label); color: var(--slate); font-size: 0.9rem; }
+.data-table td > * { justify-self: start; }
+.data-table td.actions { display: flex; justify-content: flex-end; gap: 4px; }
+.data-table td.actions::before { content: none; }
+.data-table select { width: auto; min-height: 40px; }
+.data-table .row-error { color: var(--black); font-weight: 600; font-size: 0.9rem; }
+
+@media (min-width: 640px) {
+  .data-table { border-spacing: 0; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .data-table thead { display: table-header-group; }
+  .data-table tr { display: table-row; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
+  .data-table th { text-align: left; padding: 12px 16px; font-size: 0.9rem; color: var(--slate); font-weight: 600; border-bottom: 2px solid var(--light-blue); }
+  .data-table td { display: table-cell; padding: 10px 16px; border-bottom: 1px solid #586f7c22; vertical-align: middle; }
+  .data-table td::before { content: none; }
+  .data-table tbody tr:last-child td { border-bottom: 0; }
+  .data-table tbody tr:hover { background: #b8dbd933; }
+}
+
+/* ---------- puzzle form ---------- */
+.puzzle-form { max-width: 820px; }
+.segmented { border: 0; padding: 0; margin: 0; }
+.segmented legend { font-weight: 600; margin-bottom: 4px; padding: 0; }
+.segmented label { position: relative; display: inline-block; }
+.segmented input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.segmented span {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--slate);
+  margin-left: -1px; background: var(--white); text-transform: capitalize;
+}
+.segmented label:first-of-type span { border-radius: 999px 0 0 999px; margin-left: 0; }
+.segmented label:last-of-type span { border-radius: 0 999px 999px 0; }
+.segmented input:checked + span { background: var(--black); color: var(--ghost); border-color: var(--black); }
+.segmented input:focus-visible + span { outline: 3px solid var(--green); outline-offset: 2px; }
+
+.grid-field { display: grid; gap: 12px; }
+.grid-field textarea { font-family: ui-monospace, monospace; letter-spacing: 0.08em; }
+.grid-side { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.count { color: var(--slate); }
+.count.ok { color: var(--green); font-weight: 600; }
+@media (min-width: 640px) { .grid-field { grid-template-columns: 1fr 180px; align-items: start; } }
+
+.grid-preview {
+  width: 180px; display: grid; grid-template-columns: repeat(9, 1fr); border: 2px solid var(--black);
+  border-radius: 8px; overflow: hidden; background: var(--white);
+}
+.grid-preview span {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600;
+  border-right: 1px solid var(--light-blue); border-bottom: 1px solid var(--light-blue);
+}
+.grid-preview span:nth-child(9n + 3), .grid-preview span:nth-child(9n + 6) { border-right: 2px solid var(--slate); }
+.grid-preview span:nth-child(n + 19):nth-child(-n + 27), .grid-preview span:nth-child(n + 46):nth-child(-n + 54) { border-bottom: 2px solid var(--slate); }
+.current-grid { display: flex; flex-direction: column; gap: 6px; }
+.data-table td.email { overflow-wrap: anywhere; }

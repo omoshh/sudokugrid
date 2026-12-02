@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+.venv/
+users.md
+postman_collection.json

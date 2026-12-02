@@ -1,0 +1,5 @@
+.auth { display: grid; place-items: start center; }
+.auth-card { width: 100%; max-width: 440px; padding: 28px 24px; }
+.auth-card h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0; }
+.auth-card p { margin: 0; }
+@media (min-width: 640px) { .auth-card { padding: 36px 40px; margin-top: 24px; } }

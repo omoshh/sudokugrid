@@ -1,0 +1,42 @@
+.profile h1 { margin-bottom: 4px; }
+.stats { list-style: none; padding: 0; margin: 20px 0 24px; display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+.stats li { display: flex; flex-direction: column; padding: 16px; }
+.stats strong { font-size: 1.8rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stats span { color: var(--slate); }
+.stats li:first-child { grid-column: 1 / -1; }
+@media (min-width: 640px) { .stats { grid-template-columns: repeat(5, 1fr); } .stats li:first-child { grid-column: auto; } }
+
+.profile-body { display: grid; gap: 20px; }
+@media (min-width: 1024px) {
+  /* the attempts card stretches to the height of the right column */
+  .profile-body { grid-template-columns: 1.7fr 1fr; }
+  .profile-body > .stack { gap: 20px; }
+}
+
+.profile h2 { font-size: 1.25rem; margin: 0; }
+.profile .card p { margin: 0; }
+.attempt-filters { align-items: flex-end; }
+.field-inline { display: flex; flex-direction: column; gap: 4px; }
+.field-inline label { font-weight: 600; }
+.field-inline input { width: auto; }
+
+.attempts-table a { font-weight: 600; white-space: nowrap; }
+.attempts-table .num { font-variant-numeric: tabular-nums; }
+/* fixed width so "Notes" -> "Hide notes" does not resize the columns */
+.attempts-table td.actions .btn { min-width: 8.5rem; justify-content: center; }
+.attempts-table td.attempt-notes { display: block; padding: 8px 0 0; }
+.attempts-table td.attempt-notes::before { content: none; }
+.attempts-table tr.notes-row { margin-top: -8px; }
+@media (min-width: 640px) {
+  .profile .attempts-table { box-shadow: none; border-radius: 0; }
+  .attempts-table td.attempt-notes { display: table-cell; padding: 0 0 12px; }
+  .attempts-table th, .attempts-table td { padding-inline: 8px; }
+  .attempts-table th:first-child, .attempts-table td:first-child { padding-left: 0; }
+  .attempts-table td { white-space: nowrap; }
+  .attempts-table td.attempt-notes { white-space: normal; }
+  .attempts-table tbody tr.notes-row:hover { background: none; }
+}
+.msg-ok { padding: 10px 14px; border-radius: 10px; background: var(--green); color: var(--ghost); }
+.danger-zone { border: 2px solid var(--black); }
+.attempt-notes .notes li { background: var(--white); }
+.attempt-notes .notes { box-shadow: none; background: var(--ghost); width: 100%; max-width: none; box-sizing: border-box; }

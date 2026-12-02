@@ -1,0 +1,31 @@
+.play-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+/* header as wide as board + panel, so the help button sits above the panel's right edge */
+@media (min-width: 640px) { .play { width: fit-content; max-width: 100%; margin-inline: auto; } }
+.play-head h1 { margin-bottom: 8px; }
+.stat { display: inline-flex; align-items: center; gap: 6px; color: var(--slate); font-variant-numeric: tabular-nums; }
+
+/* phone: one column. From tablet up: board | panel (pad, action, message, notes) */
+.play-layout { display: grid; gap: 20px; justify-items: center; }
+.play-panel { width: min(100%, 420px); display: flex; flex-direction: column; gap: 14px; }
+.play-panel p { margin: 0; }
+.action-row { display: flex; align-items: center; gap: 10px; }
+.action-row .btn { flex: 1; }
+.help-btn { flex: none; border: 1px solid var(--slate); background: var(--white); }
+
+@media (min-width: 640px) {
+  .play-layout { grid-template-columns: auto minmax(200px, 280px); justify-items: stretch; align-items: start; gap: 24px; }
+  .play-panel { width: 100%; }
+}
+@media (min-width: 1024px) {
+  .play-layout { grid-template-columns: auto 340px; gap: 40px; justify-content: start; }
+}
+
+.msg { padding: 10px 14px; border-radius: 10px; }
+.msg.ok { background: var(--green); color: var(--ghost); }
+.msg.bad { background: var(--black); color: var(--ghost); }
+.msg.bad a { color: var(--light-blue); }
+.msg.info { background: var(--light-blue); }
+.save-status { font-size: 0.9rem; }
+
+.help-img { display: block; width: 100%; max-width: 220px; margin: 0 auto 12px; }
+.help-list { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
