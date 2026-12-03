@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 users.md
 postman_collection.json
+report/
+pic/

@@ -4,5 +4,6 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   // the API has no CORS, so the dev server forwards /api to it
-  server: { proxy: { '/api': 'http://localhost:8000' } },
+  // API_URL is set in docker-compose.yml, where the API is the "api" service
+  server: { proxy: { '/api': process.env.API_URL ?? 'http://localhost:8000' } },
 })

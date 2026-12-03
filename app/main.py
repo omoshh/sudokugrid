@@ -1,3 +1,4 @@
+import os
 from contextlib import asynccontextmanager
 from typing import Annotated
 
@@ -20,8 +21,9 @@ from .sudoku import conflicts, keeps_givens
 async def lifespan(_):
     # ponytail: create_all instead of migrations, add Alembic once the schema starts changing
     Base.metadata.create_all(engine)
-    with Session(engine) as db:
-        seed(db)
+    if os.environ.get("ENV", "").upper() == "DEV":  # demo users and puzzles only in development
+        with Session(engine) as db:
+            seed(db)
     yield
 
 
