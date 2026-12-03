@@ -57,5 +57,5 @@
   .api-dot.online { animation: pulse 2s ease-in-out infinite; }
 }
 @media (min-width: 640px) {
-  .site-footer .bar { grid-template-columns: 1fr auto auto; align-items: center; gap: 24px; }
+  .site-footer .bar { grid-template-columns: 1fr auto; align-items: center; gap: 24px; }
 }

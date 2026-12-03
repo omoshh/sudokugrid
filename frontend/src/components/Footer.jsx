@@ -13,7 +13,6 @@ export default function Footer({ user }) {
   return (
     <footer className="site-footer">
       <div className="bar">
-        <span>sudokugrid, a KTU web lab project</span>
         <span className="api-status" role="status">
           <span className={`api-dot ${online ? 'online' : ''}`} aria-hidden />
           {online === null ? 'Checking API' : online ? 'API online' : 'API offline'}, v2.0
